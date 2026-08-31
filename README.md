@@ -2,6 +2,16 @@
 
 An Excel-based interactive dashboard built for Sterling E-Commerce, turning 12 months of raw order data (283,083 rows × 19 columns) into a business-facing view of sales, regional performance, and customer loyalty — no coding required to use it.
 
+![Sterling E-Commerce Interactive Dashboard](Sterling%20E-Commerce%20Interactive%20Dashboard.png)
+
+## Key Findings
+
+- **$231M in total transaction value** across 283,083 units sold over the 12-month period, sliced by category, region, and payment method with live slicers.
+- Sales are regionally concentrated: **South (36%) and Midwest (29%)** of the customer base drive most of the volume, versus Northeast (18%) and West (17%) — a clear signal for where to prioritize regional promotions.
+- **Loyal customers are the largest segment by count**, ahead of Occasional Shoppers, High-Potential, and New Customers — directly supporting the loyalty-scheme recommendation below.
+- **Online is the dominant payment method** (175,916 transactions) — more than Cash (101,759) and Credit (5,408) combined.
+- **Mobiles & Tablets leads all categories** by sales volume, followed by Men's Fashion and Appliances.
+
 ## Project Overview
 
 Sterling E-Commerce is a fictional online retailer spanning fashion, electronics, mobile devices, home & living, health & sports, beauty, books, and gifts. Their leadership wanted to use their order data to understand customer behaviour and improve efficiency. This project takes their raw order-level data and turns it into an interactive Excel dashboard non-technical stakeholders can filter and explore themselves.
@@ -36,13 +46,13 @@ Excel (PivotTables, Power Query, slicers/dynamic filtering)
 
 ```
 .
-├── Sterling E-Commerce Case Study.pptx     # Problem brief / business context (4 slides)
-├── Sterling E-Commerce Project.pptx        # Full analysis & insights deck (12 slides)
-├── Sterling E-Commerce Interactive Dashboard.png   # Dashboard screenshot
+├── Sterling E-Commerce Case Study.pptx             # Problem brief / business context (4 slides)
+├── Sterling E-Commerce Project.pptx                # Full analysis & insights deck (12 slides)
+├── Sterling E-Commerce Interactive Dashboard.png   # Dashboard screenshot used in this README
 └── README.md
 ```
 
-> **Note:** this repo currently contains the presentation deck and a dashboard screenshot, but not the underlying `.xlsx` workbook. If you want visitors to actually interact with the dashboard (not just view a screenshot), add the Excel file itself — that's the whole point of an "interactive" dashboard repo.
+> **Note:** this repo includes the presentation deck and a dashboard screenshot. The full interactive `.xlsx` workbook is available on request.
 
 ## Author
 
